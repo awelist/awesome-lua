@@ -87,6 +87,7 @@
 - [Lapis](https://github.com/leafo/lapis) – Web framework for OpenResty & LuaJIT.
 - [Sailor](https://github.com/sailorproject/sailor) – MVC web framework for Lua.
 - [Pegasus](https://github.com/EvandroLG/pegasus.lua) – Simple HTTP server.
+- [Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) - Protect OpenResty/nginx Lua access scripts and other server Lua at rest (beyond `luajit -b`).
 
 ## Testing
 
