@@ -1,41 +1,103 @@
-doc "Awesome Name" {
+doc "Awesome Lua" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of Lua libraries, frameworks, tools, game engines, runtimes, and learning resources — covering embedded scripting, systems programming, Neovim configuration, robotics, and game development.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [Lua.org](https://www.lua.org/) – Official Lua website.
+    | - [Lua Reference Manual](https://www.lua.org/manual/5.4/) – Language specification.
+    | - [Lua GitHub Mirror](https://github.com/lua/lua) – Source code for Lua.
+    | - [LuaRocks.org](https://luarocks.org/) – Package repository.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Lua Runtimes & Implementations" {
+    | - [Lua 5.x](https://www.lua.org/) – Standard reference implementation.
+    | - [LuaJIT](https://luajit.org/) – High-performance Just-In-Time compiler.
+    | - [PUC-Rio Lua](https://www.lua.org/) – Official Lua distribution.
+    | - [Terra](https://github.com/terralang/terra) – Low-level system programming language embedded in Lua.
+    | - [Fengari](https://github.com/fengari-lua/fengari) – Lua VM that runs in the browser (WebAssembly + JS).
+    | - [eLua](https://github.com/elua/elua) – Lua for microcontrollers.
+  }
+
+  section "Package Management" {
+    | - [LuaRocks](https://github.com/luarocks/luarocks) – Official package manager for Lua.
+    | - [luapower](http://luapower.com/) – Batteries-included Lua distribution.
+  }
+
+  section "Frameworks & Libraries" {
+    | - [Penlight](https://github.com/lunarmodules/Penlight) – Utility libraries for Lua.
+    | - [LuaFileSystem](https://github.com/lunarmodules/luafilesystem) – File system operations.
+    | - [luasocket](https://github.com/lunarmodules/luasocket) – Networking support for Lua.
+    | - [lua-cjson](https://github.com/mpx/lua-cjson) – JSON parsing and encoding.
+    | - [serpent](https://github.com/pkulchenko/serpent) – Serialization/deserialization library.
+    | - [busted](https://github.com/Olivine-Labs/busted) – Unit testing framework.
+    | - [moonscript](https://github.com/leafo/moonscript) – Syntactically sweeter language that compiles to Lua.
+    | - [lpeg](https://github.com/lunarmodules/lpeg) – Parsing expression grammars.
+  }
+
+  section "Game Development" {
+    | - [LÖVE](https://github.com/love2d/love) – 2D game development framework.
+    | - [Defold](https://github.com/defold/defold) – Cross-platform game engine that uses Lua.
+    | - [Solar2D (Corona SDK)](https://github.com/coronalabs/corona) – 2D engine using Lua scripting.
+    | - [Roblox Lua (Luau)](https://github.com/Roblox/luau) – Roblox's fast Lua VM and language extension.
+    | - [Gideros](https://github.com/gideros/gideros) – Mobile game development framework.
+  }
+
+  section "Neovim Ecosystem" {
+    | - [Neovim](https://github.com/neovim/neovim) – Modern Vim fork with Lua as its configuration language.
+    | - [lazy.nvim](https://github.com/folke/lazy.nvim) – Lightweight plugin manager for Neovim.
+    | - [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) – Syntax highlighting and parsing.
+    | - [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) – Fuzzy finder written in Lua.
+    | - [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) – Status line plugin.
+    | - [Neorg](https://github.com/nvim-neorg/neorg) – Neovim workspace and note-taking system.
+  }
+
+  section "Robotics & Embedded Systems" {
+    | - [OpenWRT Lua](https://openwrt.org/) – Embedded router OS using Lua.
+    | - [nodemcu-firmware](https://github.com/nodemcu/nodemcu-firmware) – Lua runtime for ESP8266 microcontrollers.
+    | - [luabot](https://github.com/keplerproject/luabot) – Robotics control experiments in Lua.
+    | - [ROS + Lua bindings](https://github.com/gmacario/roslua) – Experimental Lua bindings for the Robot Operating System.
+  }
+
+  section "Web & Networking" {
+    | - [OpenResty](https://github.com/openresty/openresty) – High-performance web server using Lua on Nginx.
+    | - [Kong](https://github.com/Kong/kong) – API gateway built on OpenResty and Lua.
+    | - [Lapis](https://github.com/leafo/lapis) – Web framework for OpenResty & LuaJIT.
+    | - [Sailor](https://github.com/sailorproject/sailor) – MVC web framework for Lua.
+    | - [Pegasus](https://github.com/EvandroLG/pegasus.lua) – Simple HTTP server.
+  }
+
+  section "Testing" {
+    | - [busted](https://github.com/Olivine-Labs/busted) – Lua unit testing.
+    | - [luassert](https://github.com/Olivine-Labs/luassert) – Assertion library for Lua.
+    | - [lunit](https://github.com/mkottman/lunit) – xUnit-style testing framework.
+  }
+
+  section "Learning Resources" {
+    | - [Programming in Lua](https://www.lua.org/pil/) – The official Lua book.
+    | - [Lua Users Wiki](http://lua-users.org/wiki/) – Community-maintained Lua resource.
+    | - [Lua Tutorial (TutorialsPoint)](https://www.tutorialspoint.com/lua/)
+    | - [Learn Lua in Y Minutes](https://learnxinyminutes.com/docs/lua/)
+    | - [LÖVE Wiki](https://love2d.org/wiki/Main_Page) – Game dev tutorials for Love2D.
+    | - [Neovim Lua Guide](https://github.com/nanotee/nvim-lua-guide) – Learn Lua for Neovim.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome Game Development](https://github.com/brandonhimpfen/awesome-game-development)
+    | - [Awesome Programming Languages](https://github.com/brandonhimpfen/awesome-programming-languages)
+    | - [Awesome Neovim](https://github.com/brandonhimpfen/awesome-neovim)
+    | - [Awesome Web Development](https://github.com/brandonhimpfen/awesome-web-development)
   }
 
   section "Contribute" {
@@ -45,17 +107,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
